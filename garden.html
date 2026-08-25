@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Magic Garden 🌸</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            height: 100vh;
+            overflow: hidden;
+
+            background: #dff7ff;
+
+            font-family: Arial, sans-serif;
+        }
+
+        .flower {
+            position: absolute;
+
+            font-size: 40px;
+
+            animation: grow 0.5s ease;
+        }
+
+        @keyframes grow {
+
+            from {
+                transform: scale(0);
+            }
+
+            to {
+                transform: scale(1);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<script>
+
+    document.addEventListener("click", function(event) {
+
+        const flower = document.createElement("div");
+
+        flower.className = "flower";
+
+        flower.textContent = "🌸";
+
+        flower.style.left = event.clientX + "px";
+
+        flower.style.top = event.clientY + "px";
+
+        document.body.appendChild(flower);
+
+    });
+
+</script>
+
+</body>
+</html>
